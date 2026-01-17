@@ -1,0 +1,5 @@
+{
+ "cookie": {"url":"https://chat.zalo.me","cookies":[{"name":"_ga","value":"GA1.2.1548924831.1721479900"},{"name":"_zlang","value":"vn"},{"name":"_gid","value":"GA1.2.1169302481.1768117961"},{"name":"_ga_3EM8ZPYYN3","value":"GS2.2.s1768117961$o5$g0$t1768117961$j60$l0$h0"},{"name":"zpsid","value":"45F3.447972465.0.WTZpF5xv0xClVR2fKla3iokASOTgpZg4RCqrXcH2veHX9BCrNnLLq3Vv0xC"},{"domain":".chat.zalo.me","expirationDate":1775893995.427637,"hostOnly":false,"httpOnly":true,"name":"zpw_sek","path":"/","sameSite":"lax","secure":true,"session":false,"storeId":"0","value":"GnPF.447972465.a0.ybPtcGIUMSXr6khI9PvPo7-yFACcf7kjCFyTk6RvOQ98vpgbKSqeYa7CTh55esJgUQJYBJEXX7Y2dxMUP_TPo0"},{"name":"__zi","value":"3000.SSZzejyD6zOgdh2mtnLQWYQN_RAG01ICFjIXe9fEM8WwdkIZd4rNYdIRvQJHI5U1V9_YgZ4r.1"},{"name":"__zi-legacy","value":"3000.SSZzejyD6zOgdh2mtnLQWYQN_RAG01ICFjIXe9fEM8WwdkIZd4rNYdIRvQJHI5U1V9_YgZ4r.1"},{"name":"app.event.zalo.me","value":"5592581934395096085"}]},
+    "imei": "35baa7cf-b57a-42a5-ba83-c2dff8b33737-f1f6b29a6cc1f79a0fea05b885aa33d0",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+}

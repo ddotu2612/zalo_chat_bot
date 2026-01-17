@@ -1,0 +1,730 @@
+{
+  "1887998397702354783": {
+    "active": true,
+    "canSend": false,
+    "botIsAdmin": false,
+    "joinedAt": 1768321987724,
+    "lastCheckedAt": 1768322015438,
+    "failCount": 2
+  },
+  "6508059031455667517": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768403997698,
+    "lastCheckedAt": 1768627264072,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4706928142872218942": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768492079756,
+    "lastCheckedAt": 1768627260041,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "6435721061919102780": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768492079756,
+    "lastCheckedAt": 1768627261048,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "6824854305192834778": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768576810076,
+    "lastCheckedAt": 1768627274158,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "8209902370171125891": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768576810076,
+    "lastCheckedAt": 1768627236782,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3250952031889927793": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768616334756,
+    "lastCheckedAt": 1768627215561,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7337294999523698879": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768616334756,
+    "lastCheckedAt": 1768627217590,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7512135282602817068": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768616334756,
+    "lastCheckedAt": 1768627295387,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "1217530679482411913": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768616334756,
+    "lastCheckedAt": 1768627291351,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3637671129133111063": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768617356476,
+    "lastCheckedAt": 1768627233744,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7285643445399281783": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768617356476,
+    "lastCheckedAt": 1768627284255,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5106905475261859763": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768617356476,
+    "lastCheckedAt": 1768627238788,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4766175291065202760": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627216573,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7621434353949553576": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627219610,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "2958587494667794531": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627220625,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "1275513411416046815": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627221633,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5585701964637165544": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627222642,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "8188362602521578958": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627224653,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "2664318883390374805": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627225671,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7791445931470836300": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627226681,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7492103519886180501": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627229714,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5907307799567086998": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627230719,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7357556244616995703": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627231722,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "73913839078152554": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627232730,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "8937630818223876708": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627234750,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "6661882024877568287": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627237785,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "1359868596917457843": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627240802,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3530855882197970796": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627245871,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4179801302498289005": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627246875,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "342044759173637587": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627247885,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5111560469594716035": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627248902,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3347166522471957279": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627249911,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5363614024434662147": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627254980,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "899071987056797718": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627255998,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "6390875495991768796": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627257016,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5227948847781796833": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627259031,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3520031178062526389": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627262057,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7938710523337202503": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627263066,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "6806053094129611551": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627266103,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4538809985396727185": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627267107,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "1470768438995346181": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627269121,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "1763924146948897814": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627273151,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7775146910985491338": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627275161,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "8029570425618177794": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627276164,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "152608612899684978": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627277183,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "942852390182717049": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627278191,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7766110292955575210": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627280213,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "8129229669186223804": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627281220,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3216416290476659151": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627290335,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4825021025642883481": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768618058049,
+    "lastCheckedAt": 1768627293377,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "236469819410044196": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627292365,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3069820663844843254": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627243848,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7594406742599996168": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627285263,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "2052236987748743447": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627286277,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "2608638134989097311": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627288300,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5874469240779786730": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627218597,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3210980781619297763": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627235762,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "1727332781617738132": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627239793,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "3631357599262918921": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627250927,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "8951575553317361750": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627253970,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "719469403990551440": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627265090,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "6813875945969438691": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627268116,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4157984676478850008": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627270131,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5783455944678968366": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627271138,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5268459445053246065": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627272147,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "8574412702178219666": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627279206,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5062450816613226797": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627282232,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5152783062851148782": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627283236,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5273952405711578972": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627289319,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4671463121560341176": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627294381,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4471407900409867617": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627241815,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "5924007182304574042": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627244854,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "4628533689706243415": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627251945,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7091899800497297159": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627252960,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7584416130118727213": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768622089285,
+    "lastCheckedAt": 1768627258024,
+    "failCount": 0,
+    "sendState": "OK"
+  },
+  "7356762623568011380": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768627205072,
+    "lastCheckedAt": 1768627223646,
+    "failCount": 0,
+    "sendState": "TEMP_BLOCKED"
+  },
+  "7843567735870663605": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768627205072,
+    "lastCheckedAt": 1768627227690,
+    "failCount": 0,
+    "sendState": "TEMP_BLOCKED"
+  },
+  "2328290407228600611": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768627205072,
+    "lastCheckedAt": 1768627228702,
+    "failCount": 0,
+    "sendState": "TEMP_BLOCKED"
+  },
+  "830371220392907754": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768627205072,
+    "lastCheckedAt": 1768627242831,
+    "failCount": 0,
+    "sendState": "TEMP_BLOCKED"
+  },
+  "8376248996910421074": {
+    "active": true,
+    "canSend": true,
+    "botIsAdmin": false,
+    "joinedAt": 1768627205072,
+    "lastCheckedAt": 1768627287296,
+    "failCount": 0,
+    "sendState": "TEMP_BLOCKED"
+  }
+}

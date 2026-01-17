@@ -1,0 +1,888 @@
+2025-10-11 09:23:59 - Mã Lỗi: ERR_BAD_RESPONSE - > Chú Thích Lỗi Tin Nhắn: Request failed with status code 522
+Nội Dung Lỗi: AxiosError: Request failed with status code 522
+    at settle (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/axios/lib/core/settle.js:19:12)
+    at IncomingMessage.handleStreamEnd (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/axios/lib/adapters/http.js:617:11)
+    at IncomingMessage.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+    at Axios.request (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/axios/lib/core/Axios.js:45:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async fetchHTML (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/api-crawl/video/subnhanhchill.net.js:33:15)
+    at async getHomepageMoviesFallback (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/api-crawl/video/subnhanhchill.net.js:57:13)
+    at async handleSubNhanhChillCommand (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/api-crawl/video/subnhanhchill.net.js:151:30)
+    at async handleCommand (file:///C:/Users/DELL/Desktop/1.6.22/src/commands/command.js:1408:17)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:184:35)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 00:00:11 - Mã Lỗi: ECONNRESET - > Chú Thích Lỗi Tin Nhắn: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: read ECONNRESET
+Nội Dung Lỗi: FetchError: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: read ECONNRESET
+    at ClientRequest.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketErrorListener (node:_http_client:504:5)
+    at TLSSocket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-12 16:52:28 - Mã Lỗi: ECONNRESET - > Chú Thích Lỗi Tin Nhắn: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: socket hang up
+Nội Dung Lỗi: FetchError: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: socket hang up
+    at ClientRequest.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketOnEnd (node:_http_client:528:5)
+    at TLSSocket.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-12 16:52:28 - Mã Lỗi: ECONNRESET - > Chú Thích Lỗi Tin Nhắn: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: socket hang up
+Nội Dung Lỗi: FetchError: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: socket hang up
+    at ClientRequest.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketOnEnd (node:_http_client:528:5)
+    at TLSSocket.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-12 16:52:28 - Mã Lỗi: ECONNRESET - > Chú Thích Lỗi Tin Nhắn: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: socket hang up
+Nội Dung Lỗi: FetchError: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: socket hang up
+    at ClientRequest.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketOnEnd (node:_http_client:528:5)
+    at TLSSocket.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-12 16:52:28 - Mã Lỗi: ECONNRESET - > Chú Thích Lỗi Tin Nhắn: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: read ECONNRESET
+Nội Dung Lỗi: FetchError: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: read ECONNRESET
+    at ClientRequest.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketErrorListener (node:_http_client:504:5)
+    at TLSSocket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-12 16:52:28 - Mã Lỗi: ECONNRESET - > Chú Thích Lỗi Tin Nhắn: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: read ECONNRESET
+Nội Dung Lỗi: FetchError: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: read ECONNRESET
+    at ClientRequest.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketErrorListener (node:_http_client:504:5)
+    at TLSSocket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-12 16:52:28 - Mã Lỗi: ECONNRESET - > Chú Thích Lỗi Tin Nhắn: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: read ECONNRESET
+Nội Dung Lỗi: FetchError: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: read ECONNRESET
+    at ClientRequest.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketErrorListener (node:_http_client:504:5)
+    at TLSSocket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-12 16:52:28 - Mã Lỗi: ECONNRESET - > Chú Thích Lỗi Tin Nhắn: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: socket hang up
+Nội Dung Lỗi: FetchError: request to https://tt-group-wpa.chat.zalo.me/api/group/getmg-v2?zpw_ver=647&zpw_type=30 failed, reason: socket hang up
+    at ClientRequest.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketOnEnd (node:_http_client:528:5)
+    at TLSSocket.emit (node:events:536:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2025-10-12 19:53:30 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:30 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:30 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:30 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:31 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:56 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2025-10-12 19:53:57 - Mã Lỗi: -69 - > Chú Thích Lỗi Tin Nhắn: Retry limit
+Nội Dung Lỗi: ZlBotDQTApiError: Retry limit
+    at API.getGroupInfo (file:///C:/Users/DELL/Desktop/1.6.22/src/api-zalo/apis/getGroupInfo.js:42:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getGroupInfoData (file:///C:/Users/DELL/Desktop/1.6.22/src/service-hahuyhoang/info-service/group-info.js:80:21)
+    at async messagesUser (file:///C:/Users/DELL/Desktop/1.6.22/src/automations/event-send-msg.js:148:21)
+    at async Listener.<anonymous> (file:///C:/Users/DELL/Desktop/1.6.22/src/index.js:164:5)
+2026-01-11 14:18:44 - Mã Lỗi: 114 - > Chú Thích Lỗi Tin Nhắn: Tham số không hợp lệ
+Nội Dung Lỗi: ZlBotDQTApiError: Tham số không hợp lệ
+    at API.getQRLink (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/getQRZalo.js:36:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async API.sendBusinessCard (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/sendBusinessCard.js:32:23)
+    at async checkAndSendBusinessCard (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:80:5)
+    at async messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:135:53)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:164:5)
+2026-01-11 15:25:40 - Mã Lỗi: ETIMEDOUT - > Chú Thích Lỗi Tin Nhắn: request to https://reaction.chat.zalo.me/api/group/reaction?zpw_ver=647&zpw_type=30 failed, reason: 
+Nội Dung Lỗi: FetchError: request to https://reaction.chat.zalo.me/api/group/reaction?zpw_ver=647&zpw_type=30 failed, reason: 
+    at ClientRequest.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/node_modules/node-fetch/src/index.js:108:11)
+    at ClientRequest.emit (node:events:536:35)
+    at emitErrorEvent (node:_http_client:101:11)
+    at TLSSocket.socketErrorListener (node:_http_client:504:5)
+    at TLSSocket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2026-01-12 18:30:36 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: getGroupInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getGroupInfoData is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:139:9)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:138:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/listen.js:122:20)
+2026-01-12 18:30:37 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: getGroupInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getGroupInfoData is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:139:9)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:138:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/listen.js:122:20)
+2026-01-12 18:30:37 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: getGroupInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getGroupInfoData is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:139:9)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:138:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/listen.js:122:20)
+2026-01-12 18:30:39 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: getGroupInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getGroupInfoData is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:139:9)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:138:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/listen.js:122:20)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: getGroupInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getGroupInfoData is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:139:9)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:138:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/listen.js:122:20)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:16 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:16 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:16 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:17 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 21:28:17 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:176:5)
+2026-01-12 22:05:27 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: getGroupInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getGroupInfoData is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:139:9)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:137:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/listen.js:122:20)
+2026-01-12 22:08:12 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: updateUserRank is not defined
+Nội Dung Lỗi: ReferenceError: updateUserRank is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:167:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:137:5)
+2026-01-12 22:14:20 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: superCheckBox is not defined
+Nội Dung Lỗi: ReferenceError: superCheckBox is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:142:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:137:5)
+2026-01-12 22:16:22 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: handleChatBot is not defined
+Nội Dung Lỗi: ReferenceError: handleChatBot is not defined
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:186:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:137:5)
+2026-01-12 22:22:29 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:29 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:30 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:30 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:51 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:51 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:51 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:51 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:51 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:51 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:52 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:22:52 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:58 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:58 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:58 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:58 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:58 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:58 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:23:59 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:13 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:14 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:24:15 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Reaction: handleTikTokReaction is not defined
+Nội Dung Lỗi: ReferenceError: handleTikTokReaction is not defined
+    at reactionEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-reaction.js:8:3)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:174:5)
+2026-01-12 22:55:17 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: handleChatWithGame is not defined
+Nội Dung Lỗi: ReferenceError: handleChatWithGame is not defined
+    at handleOnChatUser (file:///C:/Users/tudv/Downloads/1.6.22/src/service-hahuyhoang/service.js:54:3)
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:170:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:137:5)
+2026-01-12 23:18:41 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: checkReplySelectionsMapData is not defined
+Nội Dung Lỗi: ReferenceError: checkReplySelectionsMapData is not defined
+    at handleOnReplyFromUser (file:///C:/Users/tudv/Downloads/1.6.22/src/service-hahuyhoang/service.js:85:3)
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:173:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:137:5)
+2026-01-12 23:18:58 - Mã Lỗi: undefined - > Chú Thích Lỗi Tin Nhắn: checkReplySelectionsMapData is not defined
+Nội Dung Lỗi: ReferenceError: checkReplySelectionsMapData is not defined
+    at handleOnReplyFromUser (file:///C:/Users/tudv/Downloads/1.6.22/src/service-hahuyhoang/service.js:85:3)
+    at messagesUser (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/event-send-msg.js:173:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:137:5)
+2026-01-13 23:18:06 - [GroupHealthMonitor] Đã rời nhóm [ MMO ] PYTHONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN (6824854305192834778) - quá ít thành viên (4)
+2026-01-13 23:33:56 - [GroupHealthMonitor] Hoàn thành kiểm tra: 36 nhóm | Khỏe mạnh: 8 | Không khỏe: 28 | Đã rời: 0
+2026-01-13 23:35:12 - [GroupHealthMonitor] Đã rời nhóm Nguyễn Thị Quỳnh, Đỗ Dương (7512135282602817068) - quá ít thành viên (3)
+2026-01-13 23:35:13 - [GroupHealthMonitor] Hoàn thành kiểm tra: 6 nhóm | Khỏe mạnh: 2 | Không khỏe: 3 | Đã rời: 1
+2026-01-13 23:38:08 - [GroupHealthMonitor] Hoàn thành kiểm tra: 3 nhóm | Khỏe mạnh: 1 | Không khỏe: 2 | Đã rời: 0
+2026-01-13 23:39:39 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Nhóm: getUserInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getUserInfoData is not defined
+    at groupEvents (file:///C:/Users/tudv/Downloads/1.6.22/src/automations/events-group.js:45:24)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22/src/index.js:147:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22/src/api-zalo/apis/listen.js:153:20)
+2026-01-14 22:20:12 - [GroupHealthMonitor] Hoàn thành kiểm tra: 4 nhóm | Khỏe mạnh: 4 | Không khỏe: 0 | Đã rời: 0
+2026-01-14 23:43:31 - [GroupHealthMonitor] Hoàn thành kiểm tra: 4 nhóm | Khỏe mạnh: 4 | Không khỏe: 0 | Đã rời: 0
+2026-01-15 22:48:16 - [GroupHealthMonitor] Hoàn thành kiểm tra: 6 nhóm | Khỏe mạnh: 5 | Không khỏe: 1 | Đã rời: 0
+2026-01-16 22:20:24 - [AutoOut] Đã rời nhóm 8209902370171125891 - không thể gửi tin nhắn
+2026-01-16 22:20:26 - [GroupHealthMonitor] Hoàn thành kiểm tra: 6 nhóm | Khỏe mạnh: 5 | Không khỏe: 1 | Đã rời: 0
+2026-01-16 22:23:37 - [AutoOut] Đã rời nhóm 7512135282602817068 - không thể gửi tin nhắn
+2026-01-17 09:19:13 - [GroupHealthMonitor] Hoàn thành kiểm tra: 8 nhóm | Khỏe mạnh: 8 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 09:20:00 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ 1DONG.VN ] 0982.273.598 (3250952031889927793)
+2026-01-17 09:20:01 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] PYTHONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN (6824854305192834778)
+2026-01-17 09:20:01 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] TEST TOOL 2 - DƯỚI 50 NGƯỜI (6508059031455667517)
+2026-01-17 09:20:02 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ DIEPVINHOMES.VN ] Tuyển ĐẠI LÝ & THẤP TẦNG (7337294999523698879)
+2026-01-17 09:20:03 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] TEST TOOL 3 - KHÓA CHAT (4706928142872218942)
+2026-01-17 09:20:03 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] TEST TOOL 1 - TRÊN 50 NGƯỜI (6435721061919102780)
+2026-01-17 09:20:04 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] TEST TOOL 4 - TRÊN 50 NGƯỜI (8209902370171125891)
+2026-01-17 09:20:04 - [AutoSpamScheduler] Đã gửi spam cho nhóm: Nguyễn Thị Quỳnh, Đỗ Dương (7512135282602817068)
+2026-01-17 09:20:05 - [AutoSpamScheduler] Hoàn thành: 8 nhóm thành công, 0 nhóm lỗi
+2026-01-17 09:36:19 - [GroupHealthMonitor] Hoàn thành kiểm tra: 12 nhóm | Khỏe mạnh: 12 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 09:37:00 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ 1DONG.VN ] 0982.273.598 (3250952031889927793)
+2026-01-17 09:37:01 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] PYTHONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN (6824854305192834778)
+2026-01-17 09:37:01 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] TEST TOOL 2 - DƯỚI 50 NGƯỜI (6508059031455667517)
+2026-01-17 09:37:02 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ DIEPVINHOMES.VN ] Tuyển ĐẠI LÝ & THẤP TẦNG (7337294999523698879)
+2026-01-17 09:37:03 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ 1DONG.VN ] Cộng Đồng Kiếm Tiền Online 1DONG.VN (1217530679482411913)
+2026-01-17 09:37:03 - [AutoSpamScheduler] Đã gửi spam cho nhóm: KETOANVINACC.COM - Dịch Vụ THUẾ 0918.305.780 (3637671129133111063)
+2026-01-17 09:37:04 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ DIEPVINHOMES.VN ] News BẤT ĐỘNG SẢN (7285643445399281783)
+2026-01-17 09:37:04 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] TEST TOOL 3 - KHÓA CHAT (4706928142872218942)
+2026-01-17 09:37:05 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] TEST TOOL 1 - TRÊN 50 NGƯỜI (6435721061919102780)
+2026-01-17 09:37:06 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ 1DONG.VN ] 0965.599.188 (5106905475261859763)
+2026-01-17 09:37:06 - [AutoSpamScheduler] Đã gửi spam cho nhóm: [ MMO ] TEST TOOL 4 - TRÊN 50 NGƯỜI (8209902370171125891)
+2026-01-17 09:37:07 - [AutoSpamScheduler] Đã gửi spam cho nhóm: Nguyễn Thị Quỳnh, Đỗ Dương (7512135282602817068)
+2026-01-17 09:37:07 - [AutoSpamScheduler] Hoàn thành: 12 nhóm thành công, 0 nhóm lỗi
+2026-01-17 09:41:26 - [GroupHealthMonitor] Hoàn thành kiểm tra: 12 nhóm | Khỏe mạnh: 12 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 09:41:41 - [AutoReplyInbox] Đã reply cho Nguyễn Thị Quỳnh (703169575847089582): Xin chào! Tôi sẽ phản hồi bạn sớm nhất có thể....
+2026-01-17 09:48:00 - [GroupHealthMonitor] Hoàn thành kiểm tra: 12 nhóm | Khỏe mạnh: 12 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 10:00:51 - [GroupHealthMonitor] Hoàn thành kiểm tra: 50 nhóm | Khỏe mạnh: 50 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 10:55:51 - [GroupHealthMonitor] Hoàn thành kiểm tra: 51 nhóm | Khỏe mạnh: 51 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 10:55:54 - [AutoReplyInbox] Đã reply cho Nguyễn Thị Quỳnh (703169575847089582): Xin chào! Tôi sẽ phản hồi bạn sớm nhất có thể....
+2026-01-17 11:00:56 - [GroupHealthMonitor] Hoàn thành kiểm tra: 55 nhóm | Khỏe mạnh: 55 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 11:31:12 - [GroupHealthMonitor] Hoàn thành kiểm tra: 70 nhóm | Khỏe mạnh: 70 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 11:40:06 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Nhóm: getUserInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getUserInfoData is not defined
+    at groupEvents (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/automations/events-group.js:45:24)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/index.js:149:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/api-zalo/apis/listen.js:153:20)
+2026-01-17 11:40:06 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Nhóm: getUserInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getUserInfoData is not defined
+    at groupEvents (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/automations/events-group.js:45:24)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/index.js:149:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/api-zalo/apis/listen.js:153:20)
+2026-01-17 11:40:09 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Nhóm: getUserInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getUserInfoData is not defined
+    at groupEvents (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/automations/events-group.js:45:24)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/index.js:149:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/api-zalo/apis/listen.js:153:20)
+2026-01-17 11:50:25 - Mã Lỗi: undefined - > Chú Thích Lỗi Sự Kiện Nhóm: getUserInfoData is not defined
+Nội Dung Lỗi: ReferenceError: getUserInfoData is not defined
+    at groupEvents (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/automations/events-group.js:45:24)
+    at Listener.<anonymous> (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/index.js:149:11)
+    at Listener.emit (node:events:524:28)
+    at ws.onmessage (file:///C:/Users/tudv/Downloads/1.6.22%20(1)/1.6.22/src/api-zalo/apis/listen.js:153:20)
+2026-01-17 12:01:17 - [GroupHealthMonitor] Hoàn thành kiểm tra: 75 nhóm | Khỏe mạnh: 75 | Không khỏe: 0 | Đã rời: 0
+2026-01-17 12:21:36 - [GroupHealthMonitor] Hoàn thành kiểm tra: 80 nhóm | Khỏe mạnh: 80 | Không khỏe: 0 | Đã rời: 0
